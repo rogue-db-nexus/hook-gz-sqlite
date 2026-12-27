@@ -1,0 +1,1 @@
+Reads a gzipped git hook log, loads parsed CSV rows into SQLite, emits compact JSON stats, and exits cleanly on SIGPIPE.
